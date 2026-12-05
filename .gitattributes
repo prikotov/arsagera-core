@@ -1,0 +1,2 @@
+tests/fixtures/*.html -text
+tests/fixtures/*.xml -text
